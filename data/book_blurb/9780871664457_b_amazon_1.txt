@@ -1,0 +1,7 @@
+Media Type : Book
+Level : Beginning
+Musical Genre : Folk
+Series : Fun With
+Number of pages : 40
+
+An excellent beginner's book that teaches simple chord strumming. A companion CD and DVD are currently available and the use of one of these is highly recommended to insure accuracy of interpretation and ease in learning.

@@ -1,0 +1,1 @@
+"SQL: The Complete Reference provides an in-depth discussion of SQL fundamentals, modern SQL products, and SQLs role in trends such as data warehousing, "thinclient" architectures, and Internet-based e-commerce. This book is your one-stop resource for all you need to know about SQL."--BOOK JACKET.

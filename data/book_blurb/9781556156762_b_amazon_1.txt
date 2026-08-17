@@ -1,0 +1,1 @@
+Updated for Windows 95, a reference and tutorial for the Core areas of Windows programming is now a 32-bit book with 32-bit programs on a CD, covering such Windows 95 concerns as multithreading, GDI and OLE enhancements, and preemptive multitasking. Original. (All Users).

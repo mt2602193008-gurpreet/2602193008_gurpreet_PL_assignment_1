@@ -1,0 +1,1 @@
+After reading this book, I'm not afraid to dive into the registry to hack and slash my way through Windows problems that can't be solved any other way. A great starter, it'll get you familiar enough with the registry that you'll probably want to stay away from it forever.

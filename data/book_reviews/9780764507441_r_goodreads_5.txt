@@ -1,0 +1,1 @@
+Eh. Not particularly well-written, in my opinion. Could have used a lot more in terms of helping the user with everyday tasks rather than trying to shove everything up to and including CLI system administration in such a short book. It's okay, but not the first book I would hand someone to learn Linux.

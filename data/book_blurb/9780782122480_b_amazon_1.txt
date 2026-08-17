@@ -1,0 +1,1 @@
+A second edition of the study guide designed for students of the Implementing and Supporting Microsoft Internet Information Server X and Microsoft Index Server exam for either the MCSE certification or the Microsoft Certified Product Specialist Internet Systems Specialist certification.

@@ -1,0 +1,1 @@
+A highly accessible, up-to-date professional reference for programmers, software engineers, system administrators, or technical managers, this book integrates state-of-the-art AI techniques into intelligent agent designs using examples and exercises to lead the reader from simple reactive agents to full knowledge-based agents with natural language capabilities.

@@ -1,0 +1,1 @@
+Petzold is THE name when it comes to Windows programming tutorials. Almost everyone cites "The Petzold book" as how they started Windows 3.1 programming. This version was updated for Windows95. While I wouldn't recommend it today, I learned more from this book than any other programming book, with the exception of Mastering Turbo Pascal 6

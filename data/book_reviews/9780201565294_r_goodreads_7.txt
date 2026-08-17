@@ -1,0 +1,1 @@
+Easy to understand for those learning about the foundations of software engineering. I found the writing to be a bit opinionated at times, for example the author’s opinion on Model Based SE. Overall, thorough book that ties in Software Systems Engineering well.

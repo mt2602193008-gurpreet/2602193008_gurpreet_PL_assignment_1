@@ -1,0 +1,1 @@
+Assuming a knowledge of Java, this text explains how to further enhance a programmer's ability to manipulate the WWW. Topics covered include: the java interface; advanced utilities; Java Beans; Java and C++; optimizing techniques; and developing secure Java software.

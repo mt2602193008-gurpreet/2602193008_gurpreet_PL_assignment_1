@@ -1,0 +1,1 @@
+I dislike the format of the book. Jaynes "Probability: The Language of Science." and Savage's "The Foundations of Statistics." seem like better options if you're wanting to learn Bayesian Probability and Statistics.

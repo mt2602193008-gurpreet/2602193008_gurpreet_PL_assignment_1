@@ -1,0 +1,1 @@
+The book itself is easy to understand and covers the surface quite well. However, it is not really helpful for developers to achieve better and smoother workflow. Would recommend it to people such as business managers to grab some basic idea of how an SWE project works.

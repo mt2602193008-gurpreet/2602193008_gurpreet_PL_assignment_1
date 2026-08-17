@@ -1,0 +1,1 @@
+This networking reference covers all the networking topics from LANs, to WANs, to internetworking, to voice and data communications and the major network operating systems (including NetWare 5 and NT 5). The companion CD contains an electronic edition of the book with hyperlinked cross-references.

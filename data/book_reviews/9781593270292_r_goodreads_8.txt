@@ -1,0 +1,1 @@
+Fantastic and historically significant exploration of how the original XBox's security was defeated, while doubling as a "how-to" guide for novice XBox modding enthusiasts. The book also provides a glimpse into the methodology and processes of hardware hacking and the caveats of patent/copyright law.

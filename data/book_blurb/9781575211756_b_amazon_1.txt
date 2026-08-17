@@ -1,0 +1,1 @@
+This text addresses the features of the Apache Web server. It includes setting up the server, system administration, and organizing and securing a Web site. The CD contains source codes from the book, and utilities and demos.

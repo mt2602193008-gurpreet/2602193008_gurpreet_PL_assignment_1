@@ -1,0 +1,1 @@
+A great overall and categorized depiction of the various machines, sequences of ones and zeros, connections, standards, and abstractions which make up the internet. Concepts are illustrated with lots of pictures, which gives this book an advantage over rigorous studies of ISO standards, protocols, network structures, and technology outlines.

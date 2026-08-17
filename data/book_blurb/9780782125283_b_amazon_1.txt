@@ -1,0 +1,1 @@
+This text provides information on the UNIX operating system, including how to customize, optimize and adminster your system and how to use UNIX's Graphical User Interface.

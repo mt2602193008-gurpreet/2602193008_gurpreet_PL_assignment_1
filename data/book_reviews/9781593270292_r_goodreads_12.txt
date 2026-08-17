@@ -1,0 +1,1 @@
+Principles and introduction to working with hardware are awesome. In 2017, the legal and political bits are unfortunately a bit dated, and exclusively about the USA. (Do you remember when people were worried about manufacturers forcing hardware lockdown with TPMs and Palladium? Not surprisingly, making lock-down appealing is much more effective...) Show more

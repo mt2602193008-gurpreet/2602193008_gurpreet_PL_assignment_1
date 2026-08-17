@@ -1,0 +1,1 @@
+Personally i like these book becouse is one of the most complete javascript reference. The wey some concepts are explained are a bit dull or complicated to grasp. In my opinion the author has a hard time jumping from the simple concepts to the more advance parts of javascript. Anyway, still my favourite source for Javascript reference excluding MDN Show more

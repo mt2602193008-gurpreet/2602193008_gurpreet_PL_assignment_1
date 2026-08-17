@@ -1,0 +1,1 @@
+Very cool book. Opens my eyes up to what's possible in CS. I think it misses the mark on some things, and I'm not sure it really makes an argument (I imagine it was more revolutionary back in the day), but it is a wonderful exercise in thought marrying philosophy and computation.

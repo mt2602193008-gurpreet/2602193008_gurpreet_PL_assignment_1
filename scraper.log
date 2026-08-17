@@ -1,0 +1,12 @@
+2026-08-16 23:37:48,730 | INFO | Unified book scraper started
+2026-08-16 23:37:48,730 | INFO | CSV file: D:\All\SOATE\Study\Subjects\Programming Lab\Assignment_1\2602193008.csv
+2026-08-16 23:37:48,779 | INFO | Verification mode enabled; existing data will not be changed
+2026-08-16 23:37:49,354 | INFO | Read 5 appended JSON block(s) from amazon_metadata.json
+2026-08-16 23:37:49,728 | INFO | Read 5 appended JSON block(s) from openlibrary_metadata.json
+2026-08-16 23:37:50,512 | INFO | CSV ISBN count: 10000
+2026-08-16 23:37:50,512 | INFO | Dataset folder: D:\All\SOATE\Study\Subjects\Programming Lab\Assignment_1\data
+2026-08-16 23:37:50,512 | INFO | goodreads: 10000 metadata records (10000 from CSV), 9853 covers, 9858 blurbs, 104301 reviews
+2026-08-16 23:37:50,512 | INFO | amazon: 9936 metadata records (9936 from CSV), 9851 covers, 6961 blurbs, 0 reviews
+2026-08-16 23:37:50,512 | INFO | openlibrary: 9980 metadata records (9980 from CSV), 8197 covers, 3983 blurbs, 0 reviews
+2026-08-16 23:37:50,512 | INFO | Totals: 3 metadata JSON file(s), 27901 cover file(s), 20802 blurb file(s), 104301 review file(s)
+2026-08-16 23:37:50,512 | INFO | Unified book scraper finished

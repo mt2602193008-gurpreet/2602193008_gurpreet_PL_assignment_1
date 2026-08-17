@@ -1,0 +1,1 @@
+A manual which covers all the topics necessary for the novice to begin writing Visual Basic programs. The attached CD-ROM includes all of the samples discussed in the text and a complete project for the Personal Information Manager, as well as numerous ActiveX control demos.

@@ -1,0 +1,1 @@
+The Network Essentials exam is a component of the Microsoft Certified Systems Engineer certification. This study guide covers all the necessary aspects of the exam - network components, LANs, WANs, network comminication media, standards, protocols and network-support tools.

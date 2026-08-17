@@ -1,0 +1,1 @@
+Each chapter of this complement to any course in discrete mathematics examines an application to business, computer science, the sciences, or the social sciences. Students work these chapter-length models using basic concepts of combinatorics, graphs, recursion, relations, logic, probability, and finite state machines.

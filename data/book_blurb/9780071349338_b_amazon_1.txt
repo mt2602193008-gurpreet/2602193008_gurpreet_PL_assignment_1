@@ -1,0 +1,1 @@
+Ssh (secure shell) is an encryption program that allows a UNIX administrator to log into another computer over a network. This book shows readers how to log in to their system from anywhere, and how to prevent a cracker from getting access. The CD ROM contains ssh version 2 plus utilities.

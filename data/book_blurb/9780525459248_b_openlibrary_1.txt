@@ -1,0 +1,14 @@
+Contains:
+
+[Pooh goes visiting][1].
+[Pooh and piglet go hunting][2].
+[Eeyore loses a tail][3].
+[Christopher Robin leads an expotition][4].
+[Piglet is entirely surrounded by water][5].
+
+
+[1]: https://openlibrary.org/works/OL476823W
+[2]: https://openlibrary.org/works/OL476746W
+[3]: https://openlibrary.org/works/OL476804W
+[4]: https://openlibrary.org/works/OL476425W
+[5]: https://openlibrary.org/works/OL15658624W

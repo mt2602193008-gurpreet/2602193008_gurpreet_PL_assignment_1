@@ -1,0 +1,1 @@
+For developers who want to design for performance and administrators who need to improve performance, this book is an indispensable reference. It covers SPARC systems and peripherals and the latest release of Solaris (2.6). It includes detailed configuration and performance information not available anywhere else, plus clear explanations of how to use system monitoring tools.

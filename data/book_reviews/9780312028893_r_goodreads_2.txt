@@ -1,0 +1,1 @@
+The late John McAfee published a book in '89 on computer viruses. Contains commented x86 disassemblies for a few viruses from the time. That said, for the retro-security inclined, you'd be better off with a copy of The Little Black Book of Computer Viruses (1991)

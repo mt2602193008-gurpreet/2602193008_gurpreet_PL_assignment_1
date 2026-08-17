@@ -1,0 +1,1 @@
+It introduces the logic of c++ and syntax at the same time, therefore a good book. But the template section is hard to understand for me, therefore I recommend Stroustrup's book once you hit the template section, his book is easier to understand as it is more logical and thorough.

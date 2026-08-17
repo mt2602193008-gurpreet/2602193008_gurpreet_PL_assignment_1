@@ -1,0 +1,1 @@
+I was assigned the first 14 chapters of this book for an OS course. Overall, it was not reader-friendly. It seemed poorly-organized and the writing was confusing, rambling, and repetitive. The PDF slides didn't shed light on the content either; they were confusing and had typos. Modern Operating Systems by Tanenbaum seems like a better textbook. Show more

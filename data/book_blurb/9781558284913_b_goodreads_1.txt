@@ -1,0 +1,1 @@
+Describes how to use SQL to build and manage relational databases, explaining how to use ODBC and JDBC under Linux while detailing how to build HTML/CGI and Java front-ends. Original. (Advanced).

@@ -1,0 +1,1 @@
+Provides simple definitions for words found in Bible stories, including Biblical names and Christian doctrines.

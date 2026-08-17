@@ -1,0 +1,1 @@
+In order to analyze and design digital systems, one requires a solid foundation in hardware concepts. M. Morris Mano presents the necessary information in this introduction to the principles of computer hardware organization and design.

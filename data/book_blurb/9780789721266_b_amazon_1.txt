@@ -1,0 +1,1 @@
+Describes how to build and maintain Web products with the help of the Distributed interNet Application (DNA) architecture and explains how to utilize Visual Basic 6, HTML, ASP, Web Classes, MTS, COM+, and SQL Server 7 within a working application. Original. (Intermediate).

@@ -1,0 +1,1 @@
+More in-depth than Petzold's Programming Windows 95 this book looks at a lot of the possibilities of the Win32 API. I had fun with Petzold's book, while this one was more "nuts and bolts" uhm... sort of, since it's software.

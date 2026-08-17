@@ -1,0 +1,1 @@
+This book goes into a good amount of detail about most topics it covers. It does however spend less time than I would have liked on things like generics. Overall, it is probably the best non-single-topic-specific Java series book I have read.

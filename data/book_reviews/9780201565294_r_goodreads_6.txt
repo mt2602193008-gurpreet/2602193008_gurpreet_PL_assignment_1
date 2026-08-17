@@ -1,0 +1,1 @@
+An awful lot of the ideas in this book have been embedded into the requirement definition in my employer, and I would suspect throughout large portions of the industry. As a result, the book now reads like a long list of blindingly obvious points. I've been reading First 6th Chapters of this book in a Software Engineering course at the university.

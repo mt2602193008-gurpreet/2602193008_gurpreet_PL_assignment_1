@@ -1,0 +1,1 @@
+*[ Ok, it is the first time I ever read a book about linux, mostly I used GUI and read manuals for the little knowledge I have, it was about time to start with some shell.- ]

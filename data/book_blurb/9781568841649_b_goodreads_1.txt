@@ -1,0 +1,1 @@
+A fact-filled guide for curious Internet users covers hooking up from a variety of sources; profiles such Net services as Archie, WAIS, Gopher, and the World Wide Web; and discusses such areas as UNIX commands, FTP, telnet, finger, e-mail, and Usenet news. (Beginner).

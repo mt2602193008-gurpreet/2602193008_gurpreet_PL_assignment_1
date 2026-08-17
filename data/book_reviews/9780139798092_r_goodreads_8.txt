@@ -1,0 +1,1 @@
+I find myself often confused after reading the chapters. Bruce Eckel's Thinking in Java is much better for learning a programming language.

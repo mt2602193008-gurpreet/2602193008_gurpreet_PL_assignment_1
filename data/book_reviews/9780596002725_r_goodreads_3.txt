@@ -1,0 +1,1 @@
+I suppose this wouldn't be a slog and a half if it wasn't the edition that's 13 years out of date making it Neolithic in software/ hardware terms. You're probably better off at this point just running a VM and trying to install from scratch. Top level nerd points for pulling that off plus you'll be waay more up to date.

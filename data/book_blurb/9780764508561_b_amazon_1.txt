@@ -1,0 +1,1 @@
+"VBA for Dummies" starts with a brief background on VBA and an explanation of key jargon and theoretical concepts before going into practical programming topics, such as: VBA development environment; Visual Basic editor; coding techniques; and database programming with VBA.

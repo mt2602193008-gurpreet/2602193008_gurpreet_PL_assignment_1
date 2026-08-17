@@ -1,0 +1,1 @@
+While some of the content in this book is outdated, much of content is still relevant. Overall, the book is very good at providing useful information about the many moving parts that make up the Internet. One issue, at least in the edition on Safari Online Books (by O'Reilly), was that each of the diagrams was missing step 1 of the diagram descriptions.

@@ -1,0 +1,1 @@
+In sections it is dated, but still provides a working knowledge of networks (LAN and internet). Also provides some nice code for certain concepts. If ever asked how networks (or the internet) work, generally I just pull out this book.

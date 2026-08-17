@@ -1,0 +1,1 @@
+A good book for JavaScript newbies, but it's unnecessarily long.

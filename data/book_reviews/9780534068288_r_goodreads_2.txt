@@ -1,0 +1,1 @@
+This is a big book covering many topics like Probability, distributions, ANOVA and correlation. There are quite a few problems to solve that will help you strengthen your learning. But this book lacks explaining the concept. The author directly dives into the formula and it's usage. Detailing how to intuitively think about say, regression, will make this book really worthwhile.

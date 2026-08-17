@@ -1,0 +1,1 @@
+Five distinct subject areas including HTML (Hypertext Markup Language); CGI (Common Gateway Interface); HTTP (Hypertext Transfer Protocol); JavaScript; Server configuration.

@@ -1,0 +1,1 @@
+Offering a clear tutorial guide to the new Fortran 90 language, this book highlights Fortran 90's role as a powerful tool for problem solving in engineering and science. Having been involved in the development of the new standard, the authors provide (as a bonus) an inside perspective on the design rationale behind the major features of Fortran 90.

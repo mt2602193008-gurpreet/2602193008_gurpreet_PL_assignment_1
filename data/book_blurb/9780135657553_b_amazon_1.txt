@@ -1,0 +1,1 @@
+This book presents hardcore Java for serious programmers and is the most advanced in the SunSoft Java series to date. As well as covering the fundamentals, it offers advanced tips and tricks of the experts.

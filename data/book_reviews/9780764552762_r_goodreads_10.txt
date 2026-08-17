@@ -1,0 +1,1 @@
+Well written practical guide to things you need to know about greyhounds. I think it was a bit odd to keep pointing to another section of the book, instead of just putting the small related information in the larger section of info. For instance, " in this section I will tell you a, b, c. For a, see section 3. For b see section 9."

@@ -1,0 +1,1 @@
+if this book, then i’m sad. converse: if i’m sad then this book. inverse: if not this book, i am not sad. contrapositive: if im not sad, then not this book. conclusion: i am sad.

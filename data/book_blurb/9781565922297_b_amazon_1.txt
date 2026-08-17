@@ -1,0 +1,1 @@
+Web content providers and administrators have many sources of information, both in print and online. This text pulls together all the information into one volume for easy desktop access. This quick-reference covers HTML, CGI, Perl, HTTP, server configuration, and tools for Web administration.

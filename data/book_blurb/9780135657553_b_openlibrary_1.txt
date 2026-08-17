@@ -1,0 +1,3 @@
+With Core Java, experienced programmers can get to the heart of Java quickly and easily. You'll start with the fundamentals and move quickly to the most advanced topics. Core Java provides comprehensive coverage of all Java features including numerous tips and tricks as well as Visual Basic and C/C++ notes that compare and contrast features of Java to those languages.
+
+Core Java introduces the new Java development environments for both Solaris, and Windows 95. It presents detailed coverage of Java's AWT system for graphics programming and interface design. Then it walks you through the construction, and debugging of numerous real-world Java programs.

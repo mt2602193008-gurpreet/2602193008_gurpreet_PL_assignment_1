@@ -1,0 +1,1 @@
+Structured in a dictionary-style format, this phrasebook allows the easy access of Hindi words, and gives Urdu variants where appropriate. It contains feature boxes which provide information on dos and don'ts, cultural know-how, and other matters such as making a phone call.

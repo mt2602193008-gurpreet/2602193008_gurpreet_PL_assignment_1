@@ -1,0 +1,1 @@
+Explaining the art and science of database design, this text is a primer for people who need to manage complex data sets and are either using Linux or want to learn about Linux. It offers examples coded in a number of popular languages, including Java, and covers all distributions of Linux.

@@ -1,0 +1,24 @@
+[Autopsy Room Four][1]
+The Man in the Black Suit
+[All That You Love Will Be Carried Away][2]
+The Death of Jack Hamilton
+[In the Deathroom][3]
+The Little Sisters of Eluria
+Everything's Eventual
+[L.T.'s Theory of Pets][4]
+[The Road Virus Heads North][5]
+[Lunch at the Gotham Cafe][6]
+That Feeling, You Can Only Say What It Is in French
+[1408][7]
+[Riding the Bullet][8]
+Luckey Quarter
+
+
+[1]: https://openlibrary.org/works/OL19780171W/Autopsy_Room_Four
+[2]: https://openlibrary.org/works/OL19779523W/All_That_You_Love_Will_Be_Carried_Away
+[3]: https://openlibrary.org/works/OL19780775W/In_the_Deathroom
+[4]: https://openlibrary.org/works/OL149185W/L.T.'s_Theory_of_Pets
+[5]: https://openlibrary.org/works/OL19781079W/The_Road_Virus_Heads_North
+[6]: https://openlibrary.org/works/OL19781075W/Lunch_at_the_Gotham_Cafe
+[7]: https://openlibrary.org/works/OL19779432W/1408
+[8]: https://openlibrary.org/works/OL149155W/Riding_the_Bullet

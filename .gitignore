@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.scraper_state/
+*.sqlite
+*.sqlite-journal
+isbn_validation_report.csv
+All_Scripts_Used/

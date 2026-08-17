@@ -1,0 +1,1 @@
+This complete tutorial by three authors who contributed to the development ofthe Fortran 90 standards places a special emphasis on science and engineeringapplications. Building on the lead author's auccessful work, Fortran 77, 2ndEd., the book provides Fortran 90.

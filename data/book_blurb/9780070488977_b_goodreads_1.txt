@@ -1,0 +1,1 @@
+A brief,hands-on introduction to Lotus 1-2-3,Release 2. 2,spreadsheet software with an accurate,readable,keystroke approach,this edition includes new exercises and reference to the use of hard disk computers,review and practice exercises with a case study (used throughout all of the Microcomputing Annual Edition Lab Modules) to emphasize concepts and provide realism.

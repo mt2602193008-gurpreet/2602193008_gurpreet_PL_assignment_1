@@ -1,0 +1,1 @@
+Somewhat dated, since Microsoft has changed the Xbox architecture to thwart hacking attempts. But very interesting walkthrough and a good read for any budding hackers. There is still useful information on how to read circuit boards, why circuit traces do not always follow shortest distance paths, hints about disassembly and use of oscilloscopes to snoop the bus, etc.

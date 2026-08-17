@@ -1,0 +1,1 @@
+This particular book is by far one of my favorites for learning and referencing Apache config variables. It's clear, no-nonsense, minimalist writing style is sort of an extension to the notes in the config file itself -- well done, and my go-to guide when I want to know what I need to do very quickly.

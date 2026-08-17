@@ -1,0 +1,1 @@
+As a desktop reference, this is a great book. It is not a good place to start if you taking your first steps towards working with a database as a Java programmer. Desktop references are a thing of the past, now, and I'm not sure this book has a place in anyone's library anymore.

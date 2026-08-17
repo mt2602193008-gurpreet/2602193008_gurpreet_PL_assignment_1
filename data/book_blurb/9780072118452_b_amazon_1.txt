@@ -1,0 +1,1 @@
+Providing the conceptual framework and insight into relational database technology, this how-to guide includes comprehensive coverage of every SQL feature and topic as well as current enhancements and extensions.

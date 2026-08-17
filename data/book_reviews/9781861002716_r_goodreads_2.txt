@@ -1,0 +1,1 @@
+A well written reference covering all the material needed to add windows scripting to your toolkit.

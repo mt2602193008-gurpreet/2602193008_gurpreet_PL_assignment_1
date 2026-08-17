@@ -1,0 +1,1 @@
+This is the book that I learned HTML with. I wouldn't recommend it now for anyone who is learning the markup because it is far out of date. The updated versions may be helpful but I have not used them. I keep it around for nostalgia.

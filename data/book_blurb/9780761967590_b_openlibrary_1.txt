@@ -1,0 +1,1 @@
+This book is about the analysis of certain kinds of data, that is, only quantitative data.

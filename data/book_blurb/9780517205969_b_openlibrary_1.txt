@@ -1,0 +1,49 @@
+Contains 44 works:
+
+PLAYS (37)
+All's well that ends well
+Antony and Cleopatra
+As you like it
+Comedy of errors
+Coriolanus
+Cymbeline
+[Hamlet](https://openlibrary.org/works/OL15203981W/Hamlet)
+Julius Caesar
+King Henry IV. Part 1
+King Henry IV. Part 2
+King Henry V
+King Henry VI. Part 1
+King Henry VI. Part 2
+King Henry VI. Part 3
+King Henry VIII
+King John
+King Lear
+King Richard II
+King Richard III
+Love's labour's lost
+Macbeth
+Measure for measure
+Merchant of Venice
+Merry wives of Windsor
+Midsummer night's dream
+[Much Ado About Nothing](https://openlibrary.org/works/OL362691W)
+Othello, the Moor of Venice
+Pericles, prince of Tyre
+[Romeo and Juliet](https://openlibrary.org/works/OL258796W/Romeo_and_Juliet)
+Taming of the shrew
+[Tempest](https://openlibrary.org/works/OL362699W)
+Timon of Athens
+Titus Andronicus
+Troilus and Cressida
+Twelfth night; or what you will
+Two gentlemen of Verona
+Winter's tale
+
+POEMS (7)
+Lover's Complaint
+Passionate Pilgrim
+Phoenix and the Turtle
+Rape of Lucrece
+Sonnets
+**Sonnets to Sundry Notes of Music**
+Venus and Adonis

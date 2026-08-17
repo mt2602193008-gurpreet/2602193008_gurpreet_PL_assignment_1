@@ -1,0 +1,1 @@
+This book is completely useless for learning actual mathematics. It not only fails to explain important concepts correctly, but also transmits the author's numerous fundamental misconceptions to you (if you carelessly accept them). Knuth's "Concrete Mathematics" is far better. (Also note that this book's objective is to transfer your money to the author and his publisher.)

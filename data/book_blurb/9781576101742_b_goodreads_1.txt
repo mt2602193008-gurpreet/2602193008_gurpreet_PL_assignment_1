@@ -1,0 +1,1 @@
+-- Includes everything that master Abrash has ever written about optimization and real-time graphics. -- Explains the intricacies of Intel CPU operation and other "black art" performance issues. -- Treats both 2D and 3D graphics in great detail, with an emphasis on speed.

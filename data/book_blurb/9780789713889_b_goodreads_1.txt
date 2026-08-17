@@ -1,0 +1,1 @@
+This comprehensive guide and reference consists of 27 chapters divided into six parts of progressively increasing technical complexity and following the process of establishing a new Windows NT network, either as a self-contained entity or connected into a heterogeneous WAN. Glossary included. Annotation c. by Book News, Inc., Portland, Or.

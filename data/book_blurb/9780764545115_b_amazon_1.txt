@@ -1,0 +1,1 @@
+A reference guide to networking which covers subjects ranging from abstract syntax to Zero-slot LAN. This book is designed to compliment Novell's Dictionary of Networking, and covers the latest products and technology. Includes a CD-ROM.

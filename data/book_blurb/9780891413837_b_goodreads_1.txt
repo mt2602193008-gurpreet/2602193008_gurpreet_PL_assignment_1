@@ -1,0 +1,1 @@
+Allows readers to play the role of a tank platoon leader and participate in two missions in which their decisions will effect the outcome.

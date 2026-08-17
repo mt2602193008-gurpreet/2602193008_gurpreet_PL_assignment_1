@@ -1,0 +1,1 @@
+This informative volume clearly explains how to go about designing algorithms that exploit both the parallelism inherent in the problem to be solved and that available on the computer at hand.

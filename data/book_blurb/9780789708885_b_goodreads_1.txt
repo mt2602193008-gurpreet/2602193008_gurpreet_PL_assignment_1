@@ -1,0 +1,1 @@
+This book is an excellent desktop reference for all Perl programmers, but will predominantly be used by the more advanced users who are already familiar with the syntax. A series of jump-tables will refer the user to specific sections of the book by page number.

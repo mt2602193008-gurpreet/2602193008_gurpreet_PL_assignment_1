@@ -1,0 +1,1 @@
+Microsoft Foundational Class (MFC) is becoming a hot new standard for programmers. This book authoritatively lays the foundation for developers using MFC. Just as Programming Windows has become a classic for all Windows programmers using C and SDK, this book will become a must-have for Windows programmers using C++ with MFC libraries.

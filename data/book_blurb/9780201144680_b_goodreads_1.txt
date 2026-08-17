@@ -1,0 +1,1 @@
+This book presents graphics concepts and recent advances in graphics hardware and software. A complete graphics application program is developed in Pascal, based on both the ACM SIGGRAPH Core System of graphics subroutines and the newly adopted GKS international 2D standard.

@@ -1,0 +1,1 @@
+A solutions-oriented handbook to Apache Server. Each topic is self-contained and written with the assumption that the reader has not read any other part of the book for related information. It provides answers and instructions for solving immediate, specific problems and essential tasks.

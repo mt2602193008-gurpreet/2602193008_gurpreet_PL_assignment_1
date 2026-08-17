@@ -1,0 +1,1 @@
+Although this book is from another era it’s surprisingly relevant to the modern day. If you’re building applications or even just writing, this book gives a solid guide to the standard use of typography. Also, I finally learned what an “em” unit is having used it for web design for the last decade.

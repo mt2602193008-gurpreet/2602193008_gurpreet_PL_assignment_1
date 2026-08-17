@@ -1,0 +1,1 @@
+A beginner's guide to the Web development application covers Web design basics, Cascading Style Sheets, DHTML, CyberObjects, QuickTime video, and managing Web site resources.

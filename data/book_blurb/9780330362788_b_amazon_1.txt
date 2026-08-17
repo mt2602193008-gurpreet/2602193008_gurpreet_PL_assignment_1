@@ -1,0 +1,11 @@
+Artikelzustand: Gut
+Autor:
+Genre:
+Format:
+Erscheinungstermin:
+Anzahl der Seiten:
+Länge:
+Breite:
+Gewicht:
+Sprache:
+EAN: 9780330362788

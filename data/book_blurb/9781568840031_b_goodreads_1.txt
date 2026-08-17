@@ -1,0 +1,1 @@
+An amusing guide to installing and operating a small-scale NetWare network. Assuming little or no computing or networking background, this informative tutorial describes the four basic flavors of NetWare. The book focuses on individual topics and provides guidelines to help the reader select useful products. Illus.

@@ -1,0 +1,1 @@
+Shows how to cut a basic circle into arcs and curves and use the pieces to draw birds, animals, snowmen, fish, and many other objects and designs.
